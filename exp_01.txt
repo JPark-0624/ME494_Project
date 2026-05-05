@@ -1,0 +1,50 @@
+Starting experiments...
+lambda_collision  = 1e+06
+max_generations   = 10000
+convergence_window= 100
+
+=======================================================
+Experiment 1 — Obstacle Density  (n_wp=10, pop=100)
+=======================================================
+  Sparse  (10 obs)          | fitness=    124.11 | length= 124.11 | col=0 | gen=542
+  Medium  (25 obs)          | fitness=    144.78 | length= 144.78 | col=0 | gen=302
+  Dense   (50 obs)          | fitness=    161.14 | length= 161.14 | col=0 | gen=242
+  Saved → exp1_obstacle_density.png
+  Saved (per-frame) → exp1_sparse_anim.gif
+  Saved (per-frame) → exp1_medium_anim.gif
+  Saved (per-frame) → exp1_dense_anim.gif
+
+=======================================================
+Experiment 2 — n_waypoints  (medium density, pop=100)
+=======================================================
+  n_wp = 10                 | fitness=    135.55 | length= 135.55 | col=0 | gen=502
+  n_wp = 20                 | fitness=    177.34 | length= 177.34 | col=0 | gen=482
+  n_wp = 40                 | fitness=    578.29 | length= 578.29 | col=0 | gen=644
+  Saved → exp2_waypoints.png
+  Saved (per-frame) → exp2_n_wp10_anim.gif
+  Saved (per-frame) → exp2_n_wp20_anim.gif
+  Saved (per-frame) → exp2_n_wp40_anim.gif
+
+=======================================================
+Experiment 3 — Population Size  (medium density, n_wp=10)
+=======================================================
+  pop = 50                  | fitness=    147.47 | length= 147.47 | col=0 | gen=503
+  pop = 100                 | fitness=    135.55 | length= 135.55 | col=0 | gen=502
+  pop = 200                 | fitness=    144.78 | length= 144.78 | col=0 | gen=302
+  Saved → exp3_population.png
+  Saved (per-frame) → exp3_pop50_anim.gif
+  Saved (per-frame) → exp3_pop100_anim.gif
+  Saved (per-frame) → exp3_pop200_anim.gif
+
+=======================================================
+Summary
+=======================================================
+  Sparse  (10 obs)          | length= 124.11 | col=0 | gen=542
+  Medium  (25 obs)          | length= 144.78 | col=0 | gen=302
+  Dense   (50 obs)          | length= 161.14 | col=0 | gen=242
+  n_wp = 10                 | length= 135.55 | col=0 | gen=502
+  n_wp = 20                 | length= 177.34 | col=0 | gen=482
+  n_wp = 40                 | length= 578.29 | col=0 | gen=644
+  pop = 50                  | length= 147.47 | col=0 | gen=503
+  pop = 100                 | length= 135.55 | col=0 | gen=502
+  pop = 200                 | length= 144.78 | col=0 | gen=302

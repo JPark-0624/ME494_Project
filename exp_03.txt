@@ -1,0 +1,53 @@
+Starting experiments...
+lambda_collision  = 1e+06
+max_generations   = 10000
+convergence_window= 100
+use_restart       = True
+
+=======================================================
+Experiment 1 — Obstacle Density  (n_wp=10, pop=100)
+=======================================================
+  Shared start : [-2.26043951 43.88784398]
+  Shared goal  : [108.5859792   69.73680291]
+  Sparse  (10 obs)          | fitness=      124.24 | length= 124.24 | col=0 | gen=576 | restarts=0
+  Medium  (20 obs)          | fitness=      114.57 | length= 114.57 | col=0 | gen=547 | restarts=0
+  Dense   (30 obs)          | fitness=      140.91 | length= 140.91 | col=0 | gen=416 | restarts=0
+  Saved → exp1_obstacle_density.png
+  Saved (per-frame) → exp1_sparse_anim.gif
+  Saved (per-frame) → exp1_medium_anim.gif
+  Saved (per-frame) → exp1_dense_anim.gif
+
+=======================================================
+Experiment 2 — n_waypoints  (medium density, pop=100)
+=======================================================
+  n_wp = 10                 | fitness=      107.98 | length= 107.98 | col=0 | gen=703 | restarts=0
+  n_wp = 20                 | fitness=      721.60 | length= 218.50 | col=0 | gen=586 | restarts=0
+  n_wp = 40                 | fitness=     5198.74 | length= 750.53 | col=0 | gen=557 | restarts=2
+  Saved → exp2_waypoints.png
+  Saved (per-frame) → exp2_n_wp10_anim.gif
+  Saved (per-frame) → exp2_n_wp20_anim.gif
+  Saved (per-frame) → exp2_n_wp40_anim.gif
+
+=======================================================
+Experiment 3 — Population Size  (medium density, n_wp=10)
+=======================================================
+  pop = 50                  | fitness=      145.37 | length= 145.37 | col=0 | gen=413 | restarts=0
+  pop = 100                 | fitness=      107.98 | length= 107.98 | col=0 | gen=703 | restarts=0
+  pop = 200                 | fitness=      108.17 | length= 108.17 | col=0 | gen=652 | restarts=0
+  Saved → exp3_population.png
+  Saved (per-frame) → exp3_pop50_anim.gif
+  Saved (per-frame) → exp3_pop100_anim.gif
+  Saved (per-frame) → exp3_pop200_anim.gif
+
+=======================================================
+Summary
+=======================================================
+  Sparse  (10 obs)          | length= 124.24 | col=0 | gen=576 | restarts=0
+  Medium  (20 obs)          | length= 114.57 | col=0 | gen=547 | restarts=0
+  Dense   (30 obs)          | length= 140.91 | col=0 | gen=416 | restarts=0
+  n_wp = 10                 | length= 107.98 | col=0 | gen=703 | restarts=0
+  n_wp = 20                 | length= 218.50 | col=0 | gen=586 | restarts=0
+  n_wp = 40                 | length= 750.53 | col=0 | gen=557 | restarts=2
+  pop = 50                  | length= 145.37 | col=0 | gen=413 | restarts=0
+  pop = 100                 | length= 107.98 | col=0 | gen=703 | restarts=0
+  pop = 200                 | length= 108.17 | col=0 | gen=652 | restarts=0
